@@ -540,7 +540,7 @@ export function normalizeReport(
     stale: false,
     warnings,
     metadata: {
-      ccusageVersion: "20.0.49",
+      ccusageVersion: "20.1.4",
       offline,
       pricingMode: "auto",
       limitations: [

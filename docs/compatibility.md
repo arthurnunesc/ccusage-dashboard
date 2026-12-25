@@ -1,7 +1,7 @@
 # Compatibility and data contract
 
-Runtime: **ccusage 20.0.49**, source commit
-`d1d95c99406709d51722b3af82cd32149402c76a` (`v20.0.49`). This is a
+Runtime: **ccusage 20.1.4**, source commit
+`39959630d9cf960e2fe421be378d3c25aa000fe8` (`v20.1.4`). This is a
 **thin wrapper with limited parity**, not an identical replacement pricing engine.
 
 Since 20.0.49, completed OpenCode v2 compaction rows are counted (ccusage
@@ -9,6 +9,12 @@ Since 20.0.49, completed OpenCode v2 compaction rows are counted (ccusage
 counts Claude Agent turns once, under Claude Code (ccusage
 [#2007](https://github.com/ccusage/ccusage/issues/2007),
 [#2022](https://github.com/ccusage/ccusage/issues/2022)).
+
+Since 20.1.0, official ccusage builds send a daily usage ping (version, OS,
+architecture, command name and a random ID) unless they run with `--offline` or
+in CI. The dashboard passes `--offline` by default, which turns the ping off. If
+you set `CCUSAGE_OFFLINE=false`, also set the opt-out for the user with
+`ccusage telemetry disable`.
 
 The real-binary contract tests verify plain/compressed Codex parity and duplicate
 prevention for active and archived rollouts. See [Phase A validation](ccusage-phase-a.md).

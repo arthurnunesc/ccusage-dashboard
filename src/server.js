@@ -147,7 +147,7 @@ export function createApplication({
       return json({
         status: "ok",
         schemaVersion: 1,
-        ccusageVersion: "20.0.49",
+        ccusageVersion: "20.1.4",
       });
     if (assets.has(path)) {
       const [file, type] = /** @type {[string,string]} */ (assets.get(path));
