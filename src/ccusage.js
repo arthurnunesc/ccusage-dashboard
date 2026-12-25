@@ -1,7 +1,7 @@
 // @ts-check
 // ccusage publishes this function but does not ship declaration files.
 // @ts-expect-error -- ccusage's JavaScript wrapper has no .d.ts file.
-import { resolveNativeBinary as resolveInstalledNativeBinary } from "ccusage/src/cli.js";
+import { resolveCliRuntime } from "ccusage/src/cli.js";
 import { ReportCompatibilityError, validateReport } from "./normalize.js";
 
 /** @typedef {import("../shared/types.d.ts").Config} Config */
@@ -13,6 +13,11 @@ export class ReportRunnerError extends Error {
     this.name = "ReportRunnerError";
     this.code = code;
   }
+}
+
+/** @returns {string | undefined} */
+function resolveInstalledNativeBinary() {
+  return resolveCliRuntime({ argv: [] }).command;
 }
 
 /** Resolve only the installed native executable. @param {() => string | undefined} [resolver] */

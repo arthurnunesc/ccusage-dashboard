@@ -100,7 +100,7 @@ On Linux, browser installation may need
 CI pins the tested Bun version, uses the frozen lockfile, and runs both checks.
 CI also runs the isolated Python deployment tests; Python 3 is required for that
 scope, not for local dashboard operation.
-Keep runtime ccusage pinned at `20.0.49`; deliberate upgrades must rerun the
+Keep runtime ccusage pinned at `20.1.4`; deliberate upgrades must rerun the
 native contract and review schema/pricing changes.
 
 This release adds upstream support for active and archived Codex `.jsonl.zst`

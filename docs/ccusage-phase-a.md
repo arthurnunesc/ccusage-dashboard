@@ -87,4 +87,4 @@ The upstream compression fix described in this historical Phase A validation is
 Codex-specific. Later upstream fixes are not included in the validation above.
 Since ccusage 20.0.49, completed OpenCode v2 compaction rows are counted
 (ccusage #2050), and the unified report counts Claude Agent turns once under
-Claude Code (#2007, #2022). The dashboard now pins 20.0.49.
+Claude Code (#2007, #2022). The dashboard now pins 20.1.4.
